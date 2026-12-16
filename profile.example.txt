@@ -1,0 +1,7 @@
+Copy this file to profile.txt and describe yourself. The coach reads it on every message.
+
+- Lives in: <city> (estimate portions for local food)
+- Height / weight: <cm>, <kg>
+- Goal: <e.g. 57.5-58.5 kg and waist ~75-76 cm by the goal date; waist is the main progress marker>
+- Supplements: <e.g. 5 g creatine daily (expect ~0.5-1.5 kg water weight)>
+- Usual meals: <e.g. "chicken box" = 250 g raw chicken breast, ~380 kcal / 58 g protein>

@@ -1,0 +1,31 @@
+"""Settings, read from .env."""
+import os
+from datetime import datetime
+from zoneinfo import ZoneInfo
+
+from dotenv import load_dotenv
+
+load_dotenv()
+
+TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "")
+ALLOWED_USER_ID = int(os.getenv("ALLOWED_USER_ID", "0") or 0)
+
+PROVIDER = os.getenv("AI_PROVIDER", "gemini").lower()            # gemini | claude
+GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-flash-latest")
+# Tried in order when the main model is overloaded ("high demand") or not available on your key
+GEMINI_FALLBACKS = [m.strip() for m in os.getenv(
+    "GEMINI_FALLBACKS", "gemini-3.5-flash-lite,gemini-flash-lite-latest").split(",") if m.strip()]
+CLAUDE_MODEL = os.getenv("CLAUDE_MODEL", "claude-sonnet-5-5")
+
+# Public https address of webapp/index.html (e.g. GitHub Pages). Empty = text-only /workout.
+WEBAPP_URL = os.getenv("WEBAPP_URL", "").strip()
+
+TZ = ZoneInfo(os.getenv("TZ_NAME", "Asia/Hong_Kong"))
+KCAL = int(os.getenv("KCAL_TARGET", "1900"))
+PROTEIN = int(os.getenv("PROTEIN_TARGET", "120"))
+REMINDER = os.getenv("REMINDER_TIME", "21:30")    # empty = off
+GOAL_DATE = os.getenv("GOAL_DATE", "2027-02-06")
+
+
+def today():
+    return datetime.now(TZ).date().isoformat()
