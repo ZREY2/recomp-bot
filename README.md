@@ -4,11 +4,11 @@
 estimates calories and protein; log gym sessions in a table inside the chat; get progress charts on demand.
 Built for my own body-recomposition goal (build muscle, lose fat) and running 24/7 on a free cloud VM.
 
-<p align="center">
-  <img src="docs/workout-table.png" width="300" alt="Workout table inside Telegram">
-  &nbsp;&nbsp;
-  <img src="docs/report.png" width="300" alt="Progress report">
-</p>
+
+## 🎬 Demo
+https://github.com/user-attachments/assets/63a11a95-8006-4c50-8732-116daff054bb
+
+
 
 ## Features
 
